@@ -185,6 +185,13 @@ export default function FfcFooter() {
           <a href={siteConfig.supportedBy.url} target="_blank" rel="noopener noreferrer">
             {siteConfig.supportedBy.name}
           </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-newheightseducation.org#manage-this-site"
+            rel="noopener"
+          >
+            Manage this site
+          </a>
           {parentOrg && (
             <>
               {' | A project of '}
